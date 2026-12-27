@@ -1,4 +1,10 @@
-
+// Register service worker
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .catch(error => console.error(error));
+    });
+}
 // Load saved tasks
 let tasks = JSON.parse(localStorage.getItem("studyTasks")) || [];
 
