@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyTrack 2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <h1>StudyTrack <span>2.0</span></h1>
+            <p>Your personal study dashboard</p>
+        </header>
+
+        <main>
+            <section class="welcome">
+                <h2>Welcome back!</h2>
+                <p>Ready to make today productive?</p>
+            </section>
+
+            <section class="stats">
+                <div class="card">
+                    <h3>Study Time</h3>
+                    <p id="studyTime">0 min</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tasks Completed</h3>
+                    <p id="tasksDone">0</p>
+                </div>
+
+                
+<div class="card">
+    <h3>Daily Goal</h3>
+    <p id="dailyGoal">2 hours</p>
+    <input type="number" id="goalInput" placeholder="Hours" min="1" max="24">
+    <button id="saveGoal">Set Goal</button>
+    <div class="progress-track">
+        <div id="goalProgress"></div>
+    </div>
+    <p id="goalPercent">0% completed</p>
+</div>
+
+            </section>
+
+            <section class="tasks">
+                <h2>Today's Tasks</h2>
+                <input type="text" id="taskInput" placeholder="Enter a study task">
+                <button id="addTask">Add Task</button>
+                <ul id="taskList"></ul>
+            </section>
+            <section class="timer">
+    <h2>Study Session</h2>
+
+<section class="weekly">
+    <h2>Weekly Study Activity</h2>
+    <p class="weekly-subtitle">Your study consistency this week</p>
+
+    <div class="weekly-chart">
+        <canvas id="weeklyChart"></canvas>
+    </div>
+
+    <div class="weekly-stats">
+        <div>
+            <h3>Weekly Total</h3>
+            <p id="weeklyTotal">0h 0m</p>
+        </div>
+
+        <div>
+            <h3>Daily Average</h3>
+            <p id="weeklyAverage">0m</p>
+        </div>
+
+        <div>
+            <h3>Best Day</h3>
+            <p id="bestDay">--</p>
+        </div>
+    </div>
+</section>
+
+    <div id="timerDisplay">00:00:00</div>
+
+    <button id="startTimer">Start</button>
+    <button id="pauseTimer">Pause</button>
+    <button id="resetTimer">Reset</button>
+</section>
+        </main>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
