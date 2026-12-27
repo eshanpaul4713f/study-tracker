@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "studytrack-v1";
+const CACHE_NAME = "studytrack-v2";
 
 const FILES_TO_CACHE = [
   "./",
@@ -7,8 +7,8 @@ const FILES_TO_CACHE = [
   "./style.css",
   "./script.js",
   "./manifest.json",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", event => {
